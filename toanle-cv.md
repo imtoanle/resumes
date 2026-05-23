@@ -45,7 +45,6 @@ Solo startup building a B2B contact data and lead generation SaaS platform.
 </div>
 
 - Served as a core blockchain developer using Go and TypeScript in a remote engineering team.
-- Worked concurrently with my Tech Lead role at FPT Blockchain Lab.
 - Drove blockchain-related product and infrastructure development across backend services, integrations, and internal tools.
 - Built and maintained services powering blockchain operations, developer workflows, and platform-level product features.
 - Designed and implemented technical solutions with distributed engineering teams in a fast-moving product environment.
