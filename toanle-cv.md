@@ -2,6 +2,8 @@
 
 > <span alt="icon">&#xe60f;</span> `+84896398899`&emsp;&emsp; <span alt="icon">&#xe7ca;</span> `info@imtoanle.com`&emsp;&emsp; <span alt="icon">&#xe600;</span> [github.com/imtoanle](https://github.com/imtoanle)
 
+<img alt="avatar" src="photo-id-toan-cv.png">
+
 Technical Lead / Senior Full Stack Engineer
 
 - District 4 - Ho Chi Minh City

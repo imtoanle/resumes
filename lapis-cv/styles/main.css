@@ -151,8 +151,8 @@ img[alt="avatar"] {
     overflow: hidden;
 
     width: var(--avatar-width);
-    height: var(--avatar-width);
-    border-radius: 50%;
+    height: var(--avatar-height, var(--avatar-width));
+    border-radius: 2mm;
     border: 2px solid var(--border-color);
     box-shadow: 0 0 0 3mm var(--background-primary);
     margin: 0 0 0 3mm;
