@@ -2,7 +2,7 @@
 
 > <span alt="icon">&#xe60f;</span> `+84896398899`&emsp;&emsp; <span alt="icon">&#xe7ca;</span> `info@imtoanle.com`&emsp;&emsp; <span alt="icon">&#xe600;</span> [github.com/imtoanle](https://github.com/imtoanle)
 
-Technical Lead / Senior Full-Stack Product Engineer
+Senior Full-Stack Product Engineer | Technical Lead
 
 <img alt="avatar" src="photo-id-toan-cv.png">
 
@@ -10,16 +10,15 @@ Technical Lead / Senior Full-Stack Product Engineer
 
 ## &#xe621; Summary
 
-Technical Lead / Senior Full-Stack Product Engineer with more than 10 years of experience building SaaS products, internal tools, and web applications. Strong in Ruby on Rails, React, Node.js, TypeScript, Golang, PostgreSQL, Docker, Kubernetes, and AWS, with experience across AI products, document-processing workflows, search, analytics, and blockchain systems. Worked on system architecture, database design, production delivery, mentoring, and full-stack ownership across backend, frontend, infrastructure, deployment, monitoring, and production support. Comfortable working independently, improving requirements, and taking features from idea to release.
+Senior Full-Stack Product Engineer and Technical Lead with 10+ years of experience building SaaS products, internal platforms, and workflow-heavy web applications. Strong in Ruby on Rails, with around seven years of professional experience, alongside React, Node.js, TypeScript, Go, PostgreSQL, Elasticsearch, and ClickHouse. Built products spanning AI document workflows, B2B search, customer support automation, analytics, and blockchain infrastructure. Strong in system architecture, database design, and taking products from early requirements through delivery and production operations.
 
 ## &#xecfa; Core Skills
 
-- Backend: Ruby on Rails, Node.js, TypeScript, Golang, Ruby
-- Frontend: React, JavaScript, Vue.js, Remix
-- Data and Search: PostgreSQL, SQL, Elasticsearch, ClickHouse, TimescaleDB
-- Infrastructure: AWS, Docker, Kubernetes, Ansible
-- Engineering: System Architecture, Database Design, APIs, Background Jobs, Production Debugging
-- Domains: AI Products, OCR Workflows, SaaS, Blockchain, Search and Analytics, Workflow Automation
+- Languages: Ruby • TypeScript • JavaScript • Go
+- Frameworks: Ruby on Rails • React • Node.js • Remix • Vue.js
+- Data: PostgreSQL • Elasticsearch • ClickHouse • TimescaleDB
+- Cloud: AWS • Docker • Kubernetes • Ansible
+- Expertise: AI Products • OCR Workflows • Search Systems • Workflow Automation • System Architecture
 
 ## &#xe618; Work Experience
 
@@ -30,10 +29,10 @@ Technical Lead / Senior Full-Stack Product Engineer with more than 10 years of e
 
 Solo startup building a B2B contact data and lead generation SaaS platform.
 
-- Built the product solo from initial architecture and database design through infrastructure and delivery.
-- Developed the platform with React and Node.js, using Elasticsearch and ClickHouse for large-scale search, filtering, and analytics.
-- Built ingestion and enrichment workflows for business data and grew the searchable dataset to more than 600 million profile records.
-- Ran deployment, indexing, analytics, and production operations across the full product stack.
+- Designed and built the product solo, owning architecture, database design, development, and day-to-day operations.
+- Developed search, filtering, enrichment, and analytics workflows for a B2B lead generation platform.
+- Built ingestion and indexing pipelines that grew the searchable dataset to more than 600 million profile records.
+- Owned deployment, indexing, and production operations across the full stack, using Elasticsearch for search and ClickHouse for analytics.
 
 <div alt="entry-title">
     <h3>Full-Stack Engineer - Aitbase</h3>
@@ -42,62 +41,59 @@ Solo startup building a B2B contact data and lead generation SaaS platform.
 
 AI-assisted customer support platform built on top of Chatwoot to unify conversations and automation across customer channels.
 
-- Built an AI-assisted omnichannel support platform with React and Node.js on top of Chatwoot.
-- Integrated messaging channels including Facebook Messenger and WhatsApp so teams could manage conversations from one workspace.
-- Implemented AI-assisted replies and automation, with handoff to human agents when manual support was needed.
-- Owned backend integrations, channel synchronization, and product workflows that kept conversations, automation, and agent operations aligned.
+- Built AI-assisted support workflows on top of Chatwoot so teams could manage conversations and automation from one workspace.
+- Integrated Facebook Messenger and WhatsApp into a shared inbox instead of separate channel-specific tooling.
+- Implemented AI-assisted replies and automation with clear handoff paths to human agents.
+- Owned backend integrations and conversation workflows that kept channel sync, automation, and agent operations aligned.
 
 <div alt="entry-title">
     <h3>Blockchain Developer - Octan Network</h3>
     <p>September 2022 - January 2025</p>
 </div>
 
-- Served as a core blockchain developer using Go and TypeScript in a remote engineering team.
-- Built backend services, integrations, and internal tools supporting blockchain product and infrastructure work.
-- Delivered technical solutions across blockchain operations, developer workflows, and product features.
-- Contributed to service design and implementation in a remote engineering team.
+- Built backend services and internal tools for blockchain infrastructure and platform development using Go and TypeScript.
+- Delivered integrations and product features supporting blockchain operations, developer workflows, and data processing.
+- Contributed hands-on to service design and implementation in a remote engineering team.
 
 <div alt="entry-title">
     <h3>Tech Lead - FPT Blockchain Lab</h3>
     <p>January 2022 - January 2024</p>
 </div>
 
-- Led technical delivery for blockchain-focused initiatives within FPT Blockchain Lab.
-- Drove architecture and implementation decisions across research projects and product work.
-- Reviewed technical solutions, planned delivery, and mentored engineers across blockchain and backend components.
-- Contributed hands-on to service development and technical problem solving on key lab projects.
+- Led technical delivery for blockchain initiatives, setting architecture direction across research and product work.
+- Reviewed technical solutions, planned implementation, and mentored engineers across backend and blockchain components.
+- Contributed hands-on to key services when projects required deep technical involvement.
 
 <div alt="entry-title">
     <h3>Software Engineer - ReadyTech</h3>
     <p>October 2019 - May 2021</p>
 </div>
 
-- Delivered full-stack features in large Ruby on Rails applications used in the education and workforce management domain.
-- Worked across frontend changes, backend services, database-backed workflows, background processing, integrations, and production support.
-- Collaborated with product managers, QA, designers, and engineers to scope work and ship product improvements.
-- Balanced feature delivery, bug fixing, technical debt, and operational debugging across multiple projects in parallel.
+- Delivered full-stack product features in large Ruby on Rails systems used in education and workforce management.
+- Built PostgreSQL-backed workflows across frontend code, backend services, and integrations.
+- Partnered with product, design, QA, and engineering to scope releases, resolve production issues, and deliver improvements across projects.
 
 <div alt="entry-title">
     <h3>Technical Leader - JobReady</h3>
     <p>July 2017 - October 2019</p>
 </div>
 
-- Led a team of 5-7 engineers delivering product features and platform improvements across JobReady systems.
-- Owned architecture and database design decisions for major product enhancements and internal platforms.
-- Planned technical direction, reviewed implementation approaches, and broke large requirements into smaller milestones.
+- Led a team of 5-7 engineers delivering product enhancements and internal platforms across JobReady systems.
+- Owned architecture and database design for major workflow-heavy product changes.
+- Broke large requirements into delivery milestones, reviewed implementation plans, and communicated technical decisions with stakeholders.
 - Led the move of selected capabilities from the monolith into Go services, including Document Zipper, PDF Merger, and Chat service.
-- Wrote technical documents, shared design decisions with stakeholders, and mentored engineers on product architecture and team standards.
+- Mentored engineers and set team standards for product architecture and delivery.
 
 <div alt="entry-title">
     <h3>Ruby Developer - JobReady</h3>
     <p>November 2014 - October 2019</p>
 </div>
 
-- Delivered full-stack features across Ruby on Rails modules covering reporting, user management, business workflows, and internal tools.
-- Worked across UI behavior, controller and model logic, database changes, background jobs, and integrations in large business applications.
-- Helped shape system architecture and database design for product modules used across JobReady systems.
+- Delivered features across Ruby on Rails applications covering reporting, user management, business workflows, and internal tools.
+- Implemented UI behavior, application logic, database changes, background processing, and integrations in enterprise products.
+- Shaped system architecture and database design for shared product modules used across JobReady systems.
 - Introduced Docker and Ansible automation to improve environment consistency and deployment workflows.
-- Investigated production issues and customer-facing bugs while supporting ongoing product delivery.
+- Investigated production issues and customer-facing defects while supporting ongoing releases.
 
 <div alt="entry-title">
     <h3>Freelance Full-Stack Developer</h3>
@@ -106,11 +102,22 @@ AI-assisted customer support platform built on top of Chatwoot to unify conversa
 
 Worked across many small projects in web, app, DevOps, and IoT.
 
-- Delivered custom systems and features for clients with different technical and domain requirements.
-- Worked through full project cycles from requirements and prototyping to implementation, deployment, and support.
-- Built an early foundation in product development, hosting environments, and integration patterns.
+- Delivered custom web, app, DevOps, and IoT projects for clients with different product and technical requirements.
+- Delivered projects across the full cycle from requirements and prototyping through implementation, deployment, and support.
+- Developed early experience translating vague requests into working products and production-ready systems.
 
 ## &#xe635; Selected Projects
+
+<div alt="entry-title">
+    <h3>AI OCR & Document Processing Platform</h3>
+</div>
+
+AI-assisted document intake, OCR, validation, and review platform for vehicle dossier workflows.
+
+- Built an AI-assisted OCR workflow that unified dossier intake from Zalo webhook submissions and admin-created records into one processing pipeline.
+- Combined AI-assisted document classification, OCR field extraction, duplicate detection, validation rules, and audit logging in one review workflow.
+- Added review and override flows so uncertain extraction results could be corrected before final submission.
+- Used Cloudflare Workers, D1, R2, queues, and React-based admin tools to process dossiers and generate submission packages.
 
 <div alt="entry-title">
     <h3>FinderLab B2B Search Platform</h3>
@@ -118,10 +125,10 @@ Worked across many small projects in web, app, DevOps, and IoT.
 
 B2B contact discovery and lead generation SaaS platform.
 
-- Built the platform as a solo project, from system architecture and database design to deployment and operations.
-- Developed React and Node.js product workflows for contact discovery, search, enrichment, and verification.
-- Built ingestion, normalization, enrichment, and indexing flows for more than 600 million profile records.
+- Built a B2B contact discovery product covering ingestion, enrichment, search, verification, and analytics.
+- Designed pipelines that normalized and indexed more than 600 million profile records, supporting search, filtering, and exploration.
 - Used Elasticsearch for search and filtering, and ClickHouse for analytics and reporting.
+- Owned deployment and production operations as a solo product builder.
 
 <div alt="entry-title">
     <h3>Octan Network Reputation Scoring</h3>
@@ -130,33 +137,21 @@ B2B contact discovery and lead generation SaaS platform.
 
 On-chain reputation ranking and analytics platform for blockchain accounts and projects.
 
-- Built React and Node.js application components and backend services for blockchain reputation scoring and analytics workflows.
-- Worked on multi-chain data processing, scoring logic, APIs, and platform features used for analytics and research.
-- Shaped system architecture and database design with TimescaleDB and ClickHouse for time-series storage, reporting, and analysis.
-- Maintained AWS-based infrastructure and containerized deployment workflows supporting blockchain data processing and internal operations.
+- Built backend services and components for blockchain reputation scoring and analytics workflows.
+- Developed multi-chain data processing, scoring logic, APIs, and platform features used for analytics and research.
+- Shaped data and reporting architecture with TimescaleDB and ClickHouse for time-series storage and analysis.
+- Supported AWS-based infrastructure and containerized deployment for blockchain data processing.
 
 <div alt="entry-title">
-    <h3>AI Document Processing Platform</h3>
-</div>
-
-AI-assisted document intake, OCR, validation, and review platform for vehicle dossier workflows.
-
-- Built shared intake workflows for Zalo webhook submissions and admin-created dossiers so both channels used the same processing pipeline.
-- Worked on document classification, OCR-driven field extraction, duplicate detection, validation rules, and audit logging across the intake flow.
-- Designed review and override workflows so admins could correct uncertain extraction results and handle conditional document requirements safely.
-- Built React-based admin review interfaces and Cloudflare backend workflows using Workers, D1, R2, queues, and asynchronous processing.
-- Supported submission package generation and ZIP export workflows for dossier delivery.
-
-<div alt="entry-title">
-    <h3>Aitbase AI Omnichannel Support Platform</h3>
+    <h3>Aitbase AI Omnichannel Platform</h3>
 </div>
 
 AI-assisted customer support platform for unified conversations and automation across messaging channels.
 
-- Built a support workflow that unified conversations from multiple channels instead of separate channel-specific tools.
+- Unified customer conversations from multiple messaging channels in one support workspace.
 - Integrated Chatwoot with Facebook Messenger and WhatsApp while keeping message and conversation state synchronized.
-- Added AI-assisted replies and automation with clear escalation and handoff paths to human agents.
-- Delivered React and Node.js product logic for conversation handling, automation, and agent workflows.
+- Added AI-assisted replies, automation, and human handoff paths for support teams.
+- Implemented conversation routing, automation, and agent workflows across the product.
 
 <div alt="entry-title">
     <h3>JR Active</h3>
@@ -165,7 +160,7 @@ AI-assisted customer support platform for unified conversations and automation a
 No.1 in Australian Apprenticeships Support Software (Ruby on Rails).
 
 - Built key parts of a large Ruby on Rails platform used to manage apprenticeship support workflows and operational processes.
-- Delivered business features, maintained core modules, and improved product structure and maintainability.
+- Delivered business features, extended core platform modules, and improved product structure and maintainability.
 
 <div alt="entry-title">
     <h3>JR Plus</h3>
