@@ -23,7 +23,7 @@ Senior Full-Stack Product Engineer and Technical Lead with 10+ years of experien
 ## &#xe618; Work Experience
 
 <div alt="entry-title">
-    <h3>Full-Stack Engineer - FinderLab</h3>
+    <h3>Full-Stack Engineer - B2B SaaS Platform</h3>
     <p>October 2025 - Present</p>
 </div>
 
@@ -120,7 +120,7 @@ AI-assisted document intake, OCR, validation, and review platform for vehicle do
 - Used Cloudflare Workers, D1, R2, queues, and React-based admin tools to process dossiers and generate submission packages.
 
 <div alt="entry-title">
-    <h3>FinderLab B2B Search Platform</h3>
+    <h3>B2B Contact Search Platform</h3>
 </div>
 
 B2B contact discovery and lead generation SaaS platform.
